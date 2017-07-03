@@ -1,2 +1,7 @@
 - [x] [RabbitMQ](http://www.rabbitmq.com/) - [Prometheus RabbitMQ Exporter](https://github.com/deadtrickster/prometheus_rabbitmq_exporter)
 - [x] [Barrel DB](https://barrel-db.org/) - [Barrel Prometheus](https://gitlab.com/barrel-db/barrel-platform/tree/master/apps/barrel_prometheus)
+- [ ] [VerneMQ](https://github.com/erlio/vernemq) - [Prometheus VerneMQ](https://github.com/deadtrickster/prometheus-vernemq)
+- [ ] [Ejabberd](https://github.com/processone/ejabberd) - [Prometheus Ejabberd](https://github.com/deadtrickster/prometheus-ejabberd)
+- [ ] [emgttd](https://github.com/emqtt/emqttd) - [Prometheus emqttd](https://github.com/deadtrickster/prometheus-emqttd)
+- [ ] [Riak](https://github.com/basho/riak) - [Prometheus Riak](https://github.com/deadtrickster/prometheus-riak)
+- [ ] [CouchDB](http://couchdb.apache.org/) - [Prometheus CouchDB](https://github.com/deadtrickster/prometheus-couchdb)
