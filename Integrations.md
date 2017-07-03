@@ -1,0 +1,2 @@
+- [ ] [RabbitMQ](http://www.rabbitmq.com/) - [Prometheus RabbitMQ Exporter](https://github.com/deadtrickster/prometheus_rabbitmq_exporter)
+- [ ] [Barrel DB](https://barrel-db.org/) - [Barrel Prometheus](https://gitlab.com/barrel-db/barrel-platform/tree/master/apps/barrel_prometheus)
